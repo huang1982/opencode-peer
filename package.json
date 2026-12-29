@@ -1,0 +1,24 @@
+{
+  "name": "opencode-peer",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Peer-to-peer task delegation, file transfer, interruption and LAN discovery for OpenCode servers",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/huang1982/opencode-peer.git"
+  },
+  "homepage": "https://github.com/huang1982/opencode-peer#readme",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "multi-agent",
+    "agent-to-agent",
+    "peer-to-peer"
+  ]
+}
